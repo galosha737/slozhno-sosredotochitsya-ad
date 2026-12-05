@@ -4,8 +4,15 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light">
     <title>Сложно сосредоточиться</title>
     <script src="./scripts/script.js"></script>
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/dark.css">
+    <link rel="stylesheet" href="./styles/light.css">
+    <link rel="icon" href="./images/favicon.ico">
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
   </head>
   <body class="page">
     <header class="header decorated-zone">
@@ -35,6 +42,125 @@
           </li>
         </ul>
       </nav>
+      <div class="header__rec" aria-hidden="true">REC</div>
+
+      <h1 class="header__title">
+        no focus
+      </h1>
+
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего
+        <br>
+        Или почему нам так сложно сосредоточиться, особенно когда очень надо
+      </p>
     </header>
+    <main class="main">
+    <section class="content-section">
+      <h2 class="section-title title-decor">
+        Почему сосредоточиться так сложно
+      </h2>
+
+      <div class="content-section__cards">
+        <article class="content-card">
+          <h3 class="content-card__title title-decor">
+            Многозадачность
+          </h3>
+
+          <p class="content-card__text">
+            Как концентрация может быть устойчивой, если
+            нужно одновременно делать несколько дел?
+          </p>
+        </article>
+      </div>
+    </section>
+    <section class="content-section">
+      <h2 class="section-title title-decor">
+        Как концентрироваться лучше
+      </h2>
+
+      <div class="content-section__cards">
+        <article class="content-card">
+          <h3 class="content-card__title title-decor">
+            5 простых советов
+          </h3>
+
+          <p class="content-card__text">
+            Представьте, что перед вами стоит важная задача.
+            Разбейте её на небольшие части и выполняйте
+            последовательно.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <h3 class="content-card__title title-decor">
+            Используйте таймер
+          </h3>
+
+          <p class="content-card__text">
+            Попробуйте работать короткими интервалами,
+            чередуя работу и отдых.
+          </p>
+        </article>
+      </div>
+    </section>
+    <section class="content-section">
+      <h2 class="section-title title-decor">
+        Как отвлекаться и не переживать об этом
+      </h2>
+
+      <div class="content-section__cards">
+        <article class="content-card">
+          <h3 class="content-card__title title-decor">
+            Отдых — это важно
+          </h3>
+
+          <p class="content-card__text">
+            Не забывайте делать перерывы. Отдых помогает
+            восстановить силы и вернуться к работе.
+          </p>
+        </article>
+      </div>
+    </section>
+    <section class="gallery">
+      <h2 class="gallery__title title-decor">
+        Галерея
+      </h2>
+
+      <div class="gallery__grid">
+        <img
+          src="./images/sunset.png"
+          alt="Закат"
+          loading="lazy"
+        >
+
+        <img
+          src="./images/ice-cream.png"
+          alt="Мороженое"
+          loading="lazy"
+        >
+
+        <img
+          src="./images/tape.png"
+          alt="Аудиокассета"
+          loading="lazy"
+        >
+
+        <img
+          src="./images/books.png"
+          alt="Книги"
+          loading="lazy"
+        >
+
+        <img
+          src="./images/street.png"
+          alt="Городская улица"
+          loading="lazy"
+        >
+      </div>
+    </section>
+  </main>
+  <footer class="footer decorated-zone">
+    <h2 class="footer__title">no focus</h2>
+  </footer>
   </body>
 </html>
