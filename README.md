@@ -1,0 +1,1 @@
+https://github.com/galosha737/slozhno-sosredotochitsya-ad.git
